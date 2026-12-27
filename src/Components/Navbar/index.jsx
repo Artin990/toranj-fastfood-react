@@ -10,7 +10,7 @@ export default function Navbar() {
       <nav className="hidden lg:flex justify-between w-[70%] z-50 top-12 left-[50%] translate-x-[-50%] absolute">
         <div className="flex items-center gap-9">
           <img
-            src="/public/assets/Icon/NavIcons/LOGO.png"
+            src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/LOGO.png`}
             className="animate-sink animate-twice"
             alt=""
           />
@@ -21,7 +21,7 @@ export default function Navbar() {
                   <>
                     <img
                       className={`w-6 ${isActive ? "red-icon" : ""} `}
-                      src="/public/assets/Icon/NavIcons/Home.svg"
+                      src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/Home.svg`}
                       alt=""
                     />
                     خانه
@@ -44,7 +44,7 @@ export default function Navbar() {
                   <>
                     <img
                       className={`w-6 ${isActive ? "red-icon" : ""} `}
-                      src="/public/assets/Icon/NavIcons/Orders.svg"
+                      src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/Orders.svg`}
                       alt=""
                     />
                     سفارشات
@@ -67,7 +67,7 @@ export default function Navbar() {
                   <>
                     <img
                       className={`w-6 ${isActive ? "red-icon" : ""} `}
-                      src="/public/assets/Icon/NavIcons/Favourite.svg"
+                      src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/Favourite.svg`}
                       alt=""
                     />
                     علاقه‌مندی‌ها
@@ -90,7 +90,7 @@ export default function Navbar() {
                   <>
                     <img
                       className={`w-6 ${isActive ? "red-icon" : ""} `}
-                      src="/public/assets/Icon/NavIcons/ShoppingCart.svg"
+                      src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/ShoppingCart.svg`}
                       alt=""
                     />
                     سبدخرید
@@ -114,7 +114,7 @@ export default function Navbar() {
           >
             خروج
             <img
-              src="/public/assets/Icon/NavIcons/SolarLogout3Outline.svg"
+              src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/SolarLogout3Outline.svg`}
               className="w-6 red-icon"
               alt=""
             />
@@ -127,7 +127,7 @@ export default function Navbar() {
             ورود
             <img
               className="invert-icon w-6"
-              src="/public/assets/Icon/NavIcons/User.svg"
+              src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/User.svg`}
               alt=""
             />
           </button>
@@ -149,7 +149,7 @@ export default function Navbar() {
                 <>
                   <img
                     className={`w-6 ${isActive ? "red-icon animate-bounce" : "opacity-50"}`}
-                    src="/public/assets/Icon/NavIcons/Home.svg"
+                    src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/Home.svg`}
                     alt=""
                   />
                   خانه
@@ -169,7 +169,7 @@ export default function Navbar() {
                 <>
                   <img
                     className={`w-6 ${isActive ? "red-icon animate-bounce" : "opacity-50"}`}
-                    src="/public/assets/Icon/NavIcons/Orders.svg"
+                    src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/Orders.svg`}
                     alt=""
                   />
                   سفارشات
@@ -189,7 +189,7 @@ export default function Navbar() {
                 <>
                   <img
                     className={`w-6 ${isActive ? "red-icon animate-bounce" : "opacity-50"}`}
-                    src="/public/assets/Icon/NavIcons/Favourite.svg"
+                    src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/Favourite.svg`}
                     alt=""
                   />
                   علاقه‌مندی‌ها
@@ -209,7 +209,7 @@ export default function Navbar() {
                 <>
                   <img
                     className={`w-6 ${isActive ? "red-icon animate-bounce" : "opacity-50"}`}
-                    src="/public/assets/Icon/NavIcons/ShoppingCart.svg"
+                    src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/ShoppingCart.svg`}
                     alt=""
                   />
                   سبدخرید
@@ -224,7 +224,7 @@ export default function Navbar() {
                 className="flex flex-col items-center gap-1 text-[10px] peyda-med text-[#686868] cursor-pointer"
               >
                 <img
-                  src="/public/assets/Icon/NavIcons/SolarLogout3Outline.svg"
+                  src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/SolarLogout3Outline.svg`}
                   className="w-6 opacity-50"
                   alt=""
                 />
@@ -237,7 +237,7 @@ export default function Navbar() {
               >
                 <img
                   className="w-6 opacity-50"
-                  src="/public/assets/Icon/NavIcons/User.svg"
+                  src={`${import.meta.env.BASE_URL}assets/Icon/NavIcons/User.svg`}
                   alt=""
                 />
                 ورود

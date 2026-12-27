@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="flex flex-col gap-10 bg-[#A90E06] rounded-2xl text-white py-6 px-5 lg:px-10 peyda-med">
 
         <div className="flex justify-between items-center text-[12px] lg:text-[16px]">
-          <img src="/public/assets/Image/Footer/Frame-229.svg" className="w-16 lg:w-40 hover:animate-sink hover:animate-infinite" alt="" />
+          <img src={`${import.meta.env.BASE_URL}assets/Image/Footer/Frame-229.svg`} className="w-16 lg:w-40 hover:animate-sink hover:animate-infinite" alt="" />
           <div className="flex items-center gap-2 lg:gap-3.5">
             <span>تماس با ترنج</span>
             <div className="w-px h-3 lg:h-6 bg-[#03676B]"></div>
@@ -53,28 +53,28 @@ export default function Footer() {
             <h3>اطلاعات تماس</h3>
             <div className="flex flex-col gap-1">
               <div className="flex gap-1.5 items-center shrink-0">
-                <img className="w-4 white-icon opacity-85" src="/public/assets/Image/Footer/MaterialSymbolsLocationOnOutlineRounded.svg" alt="" />
+                <img className="w-4 white-icon opacity-85" src={`${import.meta.env.BASE_URL}assets/Image/Footer/MaterialSymbolsLocationOnOutlineRounded.svg`} alt="" />
                 <span className="text-[13px xl:text-[16px]]">آدرس :</span>
               </div>
               <span className="peyda-light opacity-50 text-[12px] xl:text-[14px]">تهران , خیابان حافظ , کوچه 50</span>
             </div>
             <div className="flex flex-col gap-1">
               <div className="flex gap-1.5 items-center shrink-0">
-                <img className="w-4 white-icon opacity-85" src="/public/assets/Image/Footer/MaterialSymbolsPhoneEnabledOutline.svg" alt="" />
+                <img className="w-4 white-icon opacity-85" src={`${import.meta.env.BASE_URL}assets/Image/Footer/MaterialSymbolsPhoneEnabledOutline.svg`} alt="" />
                 <span className="text-[13px] xl:text-[16px]">تلفن تماس :</span>
               </div>
               <span className="opacity-50 peyda-light text-[12px] xl:text-[14px]">021-2512313 - 021-123651</span>
             </div>
             <div className="flex flex-col gap-1">
               <div className="flex gap-1.5 items-center">
-                <img className="w-4 white-icon opacity-85" src="/public/assets/Image/Footer/UilInstagram.svg" alt="" />
+                <img className="w-4 white-icon opacity-85" src={`${import.meta.env.BASE_URL}assets/Image/Footer/UilInstagram.svg`} alt="" />
                 <span className="text-[13px] xl:text-[16px]">اینستاگرام :</span>
               </div>
               <span className="opacity-50 peyda-light text-[12px] xl:text-[14px]">@toranj</span>
             </div>
             <div className="flex flex-col gap-1">
               <div className="flex gap-1.5 items-center">
-                <img className="w-4 white-icon opacity-85" src="/public/assets/Image/Footer/MdiClockTimeNineOutline.svg" alt="" />
+                <img className="w-4 white-icon opacity-85" src={`${import.meta.env.BASE_URL}assets/Image/Footer/MdiClockTimeNineOutline.svg`} alt="" />
                 <span className="text-[13px] xl:text-[16px]">ساعات کاری :</span>
               </div>
               <span className="opacity-50 peyda-light text-[12px] xl:text-[14px] leading-5">
@@ -93,9 +93,9 @@ export default function Footer() {
           تمامی حقوق این وبسایت توسط کافه رستوران ترنج محفوظ است.
         </p>
         <div className="flex gap-2.5">
-          <img className="w-6 invert-icon cursor-pointer duration-300 hover:animate-flash" src="/public/assets/Image/Footer/ArcticonsTelegraph.svg" alt="" />
-          <img className="w-6 invert-icon cursor-pointer duration-300 hover:animate-flash" src="/public/assets/Image/Footer/ArcticonsMyinsta.svg" alt="" />
-          <img className="w-6 invert-icon cursor-pointer duration-300 hover:animate-flash" src="/public/assets/Image/Footer/ArcticonsWhatsapp.svg" alt="" />
+          <img className="w-6 invert-icon cursor-pointer duration-300 hover:animate-flash" src={`${import.meta.env.BASE_URL}assets/Image/Footer/ArcticonsTelegraph.svg`} alt="" />
+          <img className="w-6 invert-icon cursor-pointer duration-300 hover:animate-flash" src={`${import.meta.env.BASE_URL}assets/Image/Footer/ArcticonsMyinsta.svg`} alt="" />
+          <img className="w-6 invert-icon cursor-pointer duration-300 hover:animate-flash" src={`${import.meta.env.BASE_URL}assets/Image/Footer/ArcticonsWhatsapp.svg`} alt="" />
         </div>
       </div>
 

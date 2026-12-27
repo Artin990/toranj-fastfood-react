@@ -22,7 +22,7 @@ export default function OrderCard({ item, date, status }) {
           <div className="flex items-center">
             <img
               className="w-4 sm:w-5 gold-icon"
-              src="/public/assets/Icon/CatFood/MaterialSymbolsLightStarShineRounded.svg"
+              src={`${import.meta.env.BASE_URL}assets/Icon/CatFood/MaterialSymbolsLightStarShineRounded.svg`}
               alt=""
             />
             <span className="text-[12px] sm:text-[14px] opacity-80">{item.rating}</span>

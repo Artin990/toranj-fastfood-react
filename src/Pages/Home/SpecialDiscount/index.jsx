@@ -14,7 +14,7 @@ export default function SpecialDiscount() {
   useEffect(() => {
     (async () => {
       try {
-        const res = await fetch("db.json");
+        const res = await fetch(`${import.meta.env.BASE_URL}db.json`);
         if (!res.ok) throw new Error("Bad Request");
         const data = await res.json();
         setDisProduct(data.products);
@@ -37,7 +37,7 @@ export default function SpecialDiscount() {
       <div className="relative flex justify-center mx-auto w-[95%] sm:w-[85%] lg:w-[75%] my-[5%] text-white">
         <img
           className="w-full absolute inset-0 h-full object-cover rounded-2xl"
-          src="/public/assets/Image/DownlaodApp/APPbg.png"
+          src={`${import.meta.env.BASE_URL}assets/Image/DownlaodApp/APPbg.png`}
           alt=""
         />
 

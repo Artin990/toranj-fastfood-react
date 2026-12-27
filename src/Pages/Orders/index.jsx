@@ -28,7 +28,7 @@ export default function Order() {
           {orders.length === 0 ? (
             <div className="flex flex-col items-center justify-center flex-1 gap-3 text-[#686868] py-12">
               <img
-                src="/public/assets/Image/Fav/LsiconOrderCloseOutline.svg"
+                src={`${import.meta.env.BASE_URL}assets/Image/Fav/LsiconOrderCloseOutline.svg`}
                 className="red-icon w-10 sm:w-12 animate-bounce"
                 alt=""
               />

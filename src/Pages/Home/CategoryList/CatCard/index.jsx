@@ -29,7 +29,7 @@ export default function CatCard({
             <img
               onClick={() => toggleFavourite(product)}
               className={`w-4 cursor-pointer transition-all duration-500 hover:scale-110 ${liked ? "red-icon scale-120 animate-pulsing animate-twice" : "opacity-40"}`}
-              src="/public/assets/Image/Fav/SolarHeartAngleBold.svg"
+              src={`${import.meta.env.BASE_URL}assets/Image/Fav/SolarHeartAngleBold.svg`}
               alt=""
             />
           </div>
@@ -38,7 +38,7 @@ export default function CatCard({
             <div className="flex items-center justify-center gap-1">
               <img
                 className="w-4 -mt-1 gold-icon"
-                src="/public/assets/Icon/CatFood/MaterialSymbolsLightStarShineRounded.svg"
+                src={`${import.meta.env.BASE_URL}assets/Icon/CatFood/MaterialSymbolsLightStarShineRounded.svg`}
                 alt=""
               />
               <span className="text-[12px]">{rate}</span>
@@ -46,7 +46,7 @@ export default function CatCard({
             <div className="flex items-center justify-center gap-1">
               <img
                 className="w-3 -mt-1"
-                src="/public/assets/Icon/CatFood/IcSharpAccessTime.svg"
+                src={`${import.meta.env.BASE_URL}assets/Icon/CatFood/IcSharpAccessTime.svg`}
                 alt=""
               />
               <span className="text-[12px]">{duration} دقیقه</span>

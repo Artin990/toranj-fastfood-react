@@ -3,7 +3,7 @@ export default function DownloadApp() {
     <div className="timeline-view relative xl:my-[13%] my-[10%] flex justify-center animate-zoom-in animate-range-[entry_10%_contain_10%]">
       <img
         className="w-[95%] h-23 sm:h-37.5 xl:h-full xl:w-[80%]"
-        src="/public/assets/Image/DownlaodApp/APPbg.png"
+        src={`${import.meta.env.BASE_URL}assets/Image/DownlaodApp/APPbg.png`}
         alt=""
       />
       <div className="absolute inset-0 flex items-center justify-between w-[85%] lg:w-[65%] gap-2 md:gap-11 mx-auto text-white">
@@ -22,7 +22,7 @@ export default function DownloadApp() {
               دریافت از
               <img
                 className="w-4 md:w-6"
-                src="/public/assets/Image/DownlaodApp/LogosAppleAppStore.svg"
+                src={`${import.meta.env.BASE_URL}assets/Image/DownlaodApp/LogosAppleAppStore.svg`}
                 alt=""
               />
             </button>
@@ -30,7 +30,7 @@ export default function DownloadApp() {
               دریافت از
               <img
                 className="w-4 md:w-6"
-                src="/public/assets/Image/DownlaodApp/LogosGooglePlayIcon.svg"
+                src={`${import.meta.env.BASE_URL}assets/Image/DownlaodApp/LogosGooglePlayIcon.svg`}
                 alt=""
               />
             </button>
@@ -39,13 +39,13 @@ export default function DownloadApp() {
             دریافت مستقیــم
             <img
               className="w-6 md:w-8"
-              src="/public/assets/Image/DownlaodApp/IcOutlineAndroid.png"
+              src={`${import.meta.env.BASE_URL}assets/Image/DownlaodApp/IcOutlineAndroid.png`}
               alt=""
             />
           </button>
         </div>
 
-        <img src="/public/assets/Image/DownlaodApp/Group-75.svg" className="w-50 hidden xl:block animate-sink animate-infinite" alt="" />
+        <img src={`${import.meta.env.BASE_URL}assets/Image/DownlaodApp/Group-75.svg`} className="w-50 hidden xl:block animate-sink animate-infinite" alt="" />
       </div>
     </div>
   );

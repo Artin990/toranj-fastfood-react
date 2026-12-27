@@ -6,35 +6,35 @@
 
 @font-face {
   font-family: peyda-black;
-  src: url(/public/assets/Fonts/Peyda-Black[@fontbazi].ttf);
+  src: url(/toranj-fastfood-react/assets/Fonts/Peyda-Black[@fontbazi].ttf);
   font-weight: 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: peyda-bold;
-  src: url(/public/assets/Fonts/Peyda-Bold[@fontbazi].ttf);
+  src: url(/toranj-fastfood-react/assets/Fonts/Peyda-Bold[@fontbazi].ttf);
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: peyda-light;
-  src: url(/public/assets/Fonts/peyda-light[@fontbazi].ttf);
+  src: url(/toranj-fastfood-react/assets/Fonts/peyda-light[@fontbazi].ttf);
   font-weight: 200;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: peyda-med;
-  src: url(/public/assets/Fonts/Peyda-Medium[@fontbazi].ttf);
+  src: url(/toranj-fastfood-react/assets/Fonts/Peyda-Medium[@fontbazi].ttf);
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: peyda-regular;
-  src: url(/public/assets/Fonts/Peyda-Regular[@fontbazi].ttf);
+  src: url(/toranj-fastfood-react/assets/Fonts/Peyda-Regular[@fontbazi].ttf);
   font-weight: 400;
   font-style: normal;
   font-display: swap;

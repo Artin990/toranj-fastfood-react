@@ -8,7 +8,7 @@ export default function ShopBasketCard({ product }) {
       <img
         onClick={() => removeFromCart(product.id)}
         className="w-5 sm:w-6 red-icon cursor-pointer shrink-0 hover:animate-scale"
-        src="/public/assets/Image/BasketShop/LetsIconsRemoveLight.svg"
+        src={`${import.meta.env.BASE_URL}assets/Image/BasketShop/LetsIconsRemoveLight.svg`}
         alt=""
       />
       <img

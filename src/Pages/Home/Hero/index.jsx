@@ -3,7 +3,7 @@ export default function Hero() {
     <div className="relative overflow-hidden -top-20">
       <img
         className="w-full h-62.5 sm:h-87.5 md:h-112.5 lg:h-137.5 xl:h-162.5 2xl:h-auto object-cover object-center"
-        src="/public/assets/Image/Hero/Herobg.jpg"
+        src={`${import.meta.env.BASE_URL}assets/Image/Hero/Herobg.jpg`}
         alt=""
       />
       <div

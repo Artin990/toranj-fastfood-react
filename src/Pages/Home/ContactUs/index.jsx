@@ -12,7 +12,7 @@ export default function ContactUs() {
         <div className="group bg-white rounded-2xl flex items-center gap-2 lg:gap-3 py-5 px-4 lg:py-8 lg:px-8 duration-600 cursor-pointer hover:bg-[#A90E06]  hover:scale-104 hover:shadow-lg">
           <img
             className="w-8 lg:w-12 red-icon"
-            src="/public/assets/Image/ContactUs/MdiTelegram.svg"
+            src={`${import.meta.env.BASE_URL}assets/Image/ContactUs/MdiTelegram.svg`}
             alt=""
           />
           <div>
@@ -29,7 +29,7 @@ export default function ContactUs() {
           <div className="bg-[#F4F4F4] rounded-[10px] p-1 mr-auto hidden lg:block">
             <img
               className="w-6 red-icon-arrow"
-              src="/public/assets/Image/ContactUs/MaterialSymbolsKeyboardDoubleArrowLeftRounded.svg"
+              src={`${import.meta.env.BASE_URL}assets/Image/ContactUs/MaterialSymbolsKeyboardDoubleArrowLeftRounded.svg`}
               alt=""
             />
           </div>
@@ -38,7 +38,7 @@ export default function ContactUs() {
         <div className="group bg-white rounded-2xl flex items-center gap-2 lg:gap-3 py-5 px-4 lg:py-8 lg:px-8 duration-600 cursor-pointer hover:bg-[#A90E06] hover:scale-104 hover:shadow-lg">
           <img
             className="w-8 lg:w-12 red-icon"
-            src="/public/assets/Image/ContactUs/MynauiBrandInstagram.svg"
+            src={`${import.meta.env.BASE_URL}assets/Image/ContactUs/MynauiBrandInstagram.svg`}
             alt=""
           />
           <div>
@@ -55,7 +55,7 @@ export default function ContactUs() {
           <div className="bg-[#F4F4F4] rounded-[10px] p-1 mr-auto hidden lg:block">
             <img
               className="w-6 red-icon-arrow"
-              src="/public/assets/Image/ContactUs/MaterialSymbolsKeyboardDoubleArrowLeftRounded.svg"
+              src={`${import.meta.env.BASE_URL}assets/Image/ContactUs/MaterialSymbolsKeyboardDoubleArrowLeftRounded.svg`}
               alt=""
             />
           </div>
@@ -64,7 +64,7 @@ export default function ContactUs() {
         <div className="group bg-white rounded-2xl flex items-center gap-2 lg:gap-3 py-5 px-4 lg:py-8 lg:px-8 duration-600 cursor-pointer hover:bg-[#A90E06] hover:scale-104 hover:shadow-lg">
           <img
             className="w-8 lg:w-12 red-icon"
-            src="/public/assets/Image/ContactUs/MingcuteSocialXLine.svg"
+            src={`${import.meta.env.BASE_URL}assets/Image/ContactUs/MingcuteSocialXLine.svg`}
             alt=""
           />
           <div>
@@ -81,7 +81,7 @@ export default function ContactUs() {
           <div className="bg-[#F4F4F4] rounded-[10px] p-1 mr-auto hidden lg:block">
             <img
               className="w-6 red-icon-arrow"
-              src="/public/assets/Image/ContactUs/MaterialSymbolsKeyboardDoubleArrowLeftRounded.svg"
+              src={`${import.meta.env.BASE_URL}assets/Image/ContactUs/MaterialSymbolsKeyboardDoubleArrowLeftRounded.svg`}
               alt=""
             />
           </div>
@@ -90,7 +90,7 @@ export default function ContactUs() {
         <div className="group bg-white rounded-2xl flex items-center gap-2 lg:gap-3 py-5 px-4 lg:py-8 lg:px-8 duration-600 cursor-pointer hover:bg-[#A90E06] hover:scale-104 hover:shadow-lg">
           <img
             className="w-8 lg:w-12 red-icon rounded-sm"
-            src="/public/assets/Image/ContactUs/IcTwotoneWhatsapp.svg"
+            src={`${import.meta.env.BASE_URL}assets/Image/ContactUs/IcTwotoneWhatsapp.svg`}
             alt=""
           />
           <div>
@@ -107,7 +107,7 @@ export default function ContactUs() {
           <div className="bg-[#F4F4F4] rounded-[10px] p-1 mr-auto hidden lg:block">
             <img
               className="w-6 red-icon-arrow"
-              src="/public/assets/Image/ContactUs/MaterialSymbolsKeyboardDoubleArrowLeftRounded.svg"
+              src={`${import.meta.env.BASE_URL}assets/Image/ContactUs/MaterialSymbolsKeyboardDoubleArrowLeftRounded.svg`}
               alt=""
             />
           </div>

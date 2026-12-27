@@ -38,7 +38,7 @@ export default function ShopProvider({ children }) {
   useEffect(() => {
     (async () => {
       try {
-        const res = await fetch("db.json");
+        const res = await fetch(`${import.meta.env.BASE_URL}db.json`);
         if (!res.ok) throw new Error("Bad request");
         const data = await res.json();
         setProduct(data.products);

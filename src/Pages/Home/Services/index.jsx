@@ -12,7 +12,7 @@ export default function Services() {
         <div className="flex flex-col items-center w-60 gap-2.5">
           <img
             className="w-24 duration-400 hover:animate-wiggle-more hover:scale-115"
-            src="/public/assets/Image/Services/Group-61.png"
+            src={`${import.meta.env.BASE_URL}assets/Image/Services/Group-61.png`}
             alt=""
           />
           <h2 className="text-[14px] md:text-[18px] text-center lg:text-[20px] peyda-med">
@@ -31,14 +31,14 @@ export default function Services() {
           </span>
           <img
             className="w-24 duration-400 hover:animate-wiggle-more hover:scale-115"
-            src="/public/assets/Image/Services/Group-62.png"
+            src={`${import.meta.env.BASE_URL}assets/Image/Services/Group-62.png`}
             alt=""
           />
         </div>
         <div className="flex flex-col items-center w-60 gap-2.5">
           <img
             className="w-24 duration-400 hover:animate-wiggle-more hover:scale-115"
-            src="/public/assets/Image/Services/Group-63.png"
+            src={`${import.meta.env.BASE_URL}assets/Image/Services/Group-63.png`}
             alt=""
           />
           <h2 className="text-[14px] md:text-[18px] text-center lg:text-[20px] peyda-med">
@@ -58,7 +58,7 @@ export default function Services() {
           </span>
           <img
             className="w-24 duration-400 hover:animate-wiggle-more hover:scale-115"
-            src="/public/assets/Image/Services/Group-64.png"
+            src={`${import.meta.env.BASE_URL}assets/Image/Services/Group-64.png`}
             alt=""
           />
         </div>

@@ -9,7 +9,7 @@ export default function Favourite() {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center gap-4 text-center px-4">
         <img
-          src="/public/assets/Image/Fav/SolarHeartsBroken.svg"
+          src={`${import.meta.env.BASE_URL}assets/Image/Fav/SolarHeartsBroken.svg`}
           className="red-icon w-16 sm:w-20 animate-heartbeat animate-duration-2000 animate-infinite"
           alt=""
         />
@@ -72,7 +72,7 @@ export default function Favourite() {
                       <img
                         onClick={() => toggleFavourite(product)}
                         className="w-4 cursor-pointer transition-all red-icon duration-500 hover:scale-110 shrink-0 scale-120 animate-pulsing animate-twice"
-                        src="/public/assets/Image/Fav/SolarHeartAngleBold.svg"
+                        src={`${import.meta.env.BASE_URL}assets/Image/Fav/SolarHeartAngleBold.svg`}
                         alt=""
                       />
                     </div>
@@ -85,7 +85,7 @@ export default function Favourite() {
                       <div className="flex items-center gap-1">
                         <img
                           className="w-4 -mt-1 gold-icon"
-                          src="/public/assets/Icon/CatFood/MaterialSymbolsLightStarShineRounded.svg"
+                          src={`${import.meta.env.BASE_URL}assets/Icon/CatFood/MaterialSymbolsLightStarShineRounded.svg`}
                           alt=""
                         />
                         <span className="text-[12px]">{product.rating}</span>
@@ -93,7 +93,7 @@ export default function Favourite() {
                       <div className="flex items-center gap-1">
                         <img
                           className="w-3 -mt-1"
-                          src="/public/assets/Icon/CatFood/IcSharpAccessTime.svg"
+                          src={`${import.meta.env.BASE_URL}assets/Icon/CatFood/IcSharpAccessTime.svg`}
                           alt=""
                         />
                         <span className="text-[12px]">

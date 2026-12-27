@@ -34,7 +34,7 @@ export default function ShopBasket() {
           {cart.length === 0 ? (
             <div className="flex flex-col items-center bg-white rounded-2xl p-8 sm:p-10 text-center text-[#686868] peyda-med gap-2">
               <img
-                src="/public/assets/Image/Fav/SolarCart3Outline.svg"
+                src={`${import.meta.env.BASE_URL}assets/Image/Fav/SolarCart3Outline.svg`}
                 className="mb-3 red-icon w-12 sm:w-16 animate-bounce"
               />
               سبد خریدت خالیه!
