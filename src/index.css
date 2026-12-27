@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "tailwind-animations";
+@import "tailwindcss-animated";
+
+@font-face {
+  font-family: peyda-black;
+  src: url(/public/assets/Fonts/Peyda-Black[@fontbazi].ttf);
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: peyda-bold;
+  src: url(/public/assets/Fonts/Peyda-Bold[@fontbazi].ttf);
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: peyda-light;
+  src: url(/public/assets/Fonts/peyda-light[@fontbazi].ttf);
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: peyda-med;
+  src: url(/public/assets/Fonts/Peyda-Medium[@fontbazi].ttf);
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: peyda-regular;
+  src: url(/public/assets/Fonts/Peyda-Regular[@fontbazi].ttf);
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.peyda-bold {
+  font-family: peyda-bold !important;
+}
+.peyda-med {
+  font-family: peyda-med !important;
+}
+.peyda-light {
+  font-family: peyda-light !important;
+}
+.peyda-black {
+  font-family: peyda-black !important;
+}
+
+.red-icon-arrow {
+  filter: invert(11%) sepia(90%) saturate(4000%) hue-rotate(357deg)
+    brightness(85%) contrast(110%) !important;
+}
+.red-icon {
+  filter: invert(11%) sepia(90%) saturate(4000%) hue-rotate(357deg)
+    brightness(85%) contrast(110%) !important;
+}
+.gold-icon {
+  filter: brightness(0) saturate(100%) invert(65%) sepia(91%) saturate(700%)
+    hue-rotate(2deg) brightness(103%);
+}
+
+body {
+  background: #f4f4f4;
+  font-family: peyda-regular;
+  user-select: none;
+}
+.invert-icon {
+  filter: invert(1) !important;
+}
+
+.group:hover .red-icon {
+  filter: invert(1) !important;
+}
+.white-icon {
+  filter: invert(1) !important;
+}
+
+.custom-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: #f4f4f4;
+  /* border-radius: 10px; */
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #a90e06;
+  /* border-radius: 10px; */
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: #8a0b05;
+}
+
+.cm-scroll::-webkit-scrollbar {
+  width: 1px;
+}
+
+.cm-scroll::-webkit-scrollbar-track {
+  background: none;
+}
+
+.cm-scroll::-webkit-scrollbar-thumb {
+  background: none;
+}
+
+.cm-scroll::-webkit-scrollbar-thumb:hover {
+  background: none;
+}
+
+.swiper-pagination-bullet-active {
+  background: #ffa600 !important;
+}
